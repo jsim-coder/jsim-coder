@@ -21,6 +21,17 @@ Cybersecurity and technology executive with 20+ years of experience across cyber
 
 ## Experience
 
+### Professional Development - Career Break
+**Vulnerability Management, Application Security & Security Assurance Testing** | Jan 2025 – Present
+- Agentic AI and AWS Serverless Development - Development
+    - [Land Title Dealings Application] - (https://codified.com.au/projects/mitigate)
+    - [Trade Job Booking System] - (https://codified.com.au/projects/mystyled)
+    - [Plumbing Leads site] - (https://codified.com.au/projects/atlantis-filtration)  
+    - [Consulting site] - (https://codified.com.au)      
+- Strategic Writing and Publishing [Australin Diesel Independence](https://www.aspistrategist.org.au/battery-electric-freight-trains-would-lift-australias-energy-independence) 
+- Block Chain Analytics
+- Open Weight AI Models
+
 ### Macquarie Group — Director of Engineering
 **Vulnerability Management, Application Security & Security Assurance Testing** | Aug 2023 – Dec 2025
 
