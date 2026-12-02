@@ -8,7 +8,9 @@ Sydney, New South Wales, Australia
 
 ## Summary
 
-Cybersecurity and technology executive with 20+ years of experience across cybersecurity strategy, cloud platforms, infrastructure operations, technology risk, and operational resilience in large, complex, and highly regulated environments. Proven record leading global multidisciplinary teams, driving control uplift and transformation programs, and advising C-suite executives and boards on technology risk, security strategy, and investment decisions.
+Cybersecurity and technology executive with 20+ years of experience across cybersecurity strategy, cloud platforms, infrastructure operations, technology risk, and operational resilience in large, complex, and highly regulated environments. 
+
+A "T-shaped" executive combining deep hands-on expertise in cloud and AI security with the strategic breadth to innovate, influence C-suite and board decisions, and deliver enterprise-scale transformation.
 
 ## Career Highlights
 
@@ -22,17 +24,18 @@ Cybersecurity and technology executive with 20+ years of experience across cyber
 ## Experience
 
 ### Professional Development - Career Break
-**Vulnerability Management, Application Security & Security Assurance Testing** | Jan 2025 – Present
-- Agentic AI and AWS Serverless Development - Development
-    - [Land Title Dealings Application] - (https://codified.com.au/projects/mitigate)
-    - [Trade Job Booking System] - (https://codified.com.au/projects/mystyled)
-    - [Plumbing Leads site] - (https://codified.com.au/projects/atlantis-filtration)  
-    - [Consulting site] - (https://codified.com.au)      
-- Strategic Writing and Publishing [Australin Diesel Independence](https://www.aspistrategist.org.au/battery-electric-freight-trains-would-lift-australias-energy-independence) 
+**Technology R&D** | Jan 2026 – Present
+
+- Agentic AI and AWS Serverless Development
+    - [Land Title Dealings Application](https://codified.com.au/projects/mitigate)
+    - [Trade Job Booking System](https://codified.com.au/projects/mystyled)
+    - [Plumbing Leads site](https://codified.com.au/projects/atlantis-filtration)  
+    - [Consulting site](https://codified.com.au)      
+- Strategic Writing and Publishing [Australian Diesel Independence](https://www.aspistrategist.org.au/battery-electric-freight-trains-would-lift-australias-energy-independence) 
 - Block Chain Analytics
 - Open Weight AI Models
 
-### Macquarie Group — Director of Engineering
+### Macquarie Group — Cybersecurity
 **Vulnerability Management, Application Security & Security Assurance Testing** | Aug 2023 – Dec 2025
 
 - Led a global team of 40–60+ professionals spanning vulnerability management, application security, and security assurance testing across applications, cloud, containers, networks, endpoints, and mobile.
@@ -41,17 +44,38 @@ Cybersecurity and technology executive with 20+ years of experience across cyber
 - Represented the function during critical incidents, providing executive risk advice and embedding continuous improvement into incident response practices.
 - Presented security metrics, key risk indicators, and program status to the Board Risk Committee and senior executive forums.
 
+### Macquarie Group — Portfolio Owner, Global Database Services & Platform Services
+**Infrastructure** | Mar 2020 – Aug 2023
+
+- Owned global database, observability, middleware, and scheduling platforms across APAC, EMEA, and the US, operating as internal platform provider to global business units.
+- Architected budget and technical migration strategies from legacy on-premises infrastructure to AWS-based platforms, reducing compliance backlogs while maintaining high operational resilience.
+- Partnered with engineering, risk, and business customers to streamline platform governance and improve service reliability.
+
+
 ### Macquarie Group — Service Owner, Google Cloud Platform
-**Banking and Financial Services Division** | 2018 – Aug 2023
+**Banking and Financial Services Division** | Nov 2018 – Mar 2020
 
 - Owned and operated the Google Cloud platform serving the Banking and Financial Services division, with accountability for service quality, governance, cost, and delivery risk.
-- Led platform strategy, roadmaps, and multi-year investment planning aligned to divisional priorities.
-- Drove adoption of cloud governance, security-by-design, and operational resilience practices across the platform portfolio.
+- Secured executive sponsorship and funding through the Google Cloud business case and negotiation of the global enterprise agreement.
+- Guided cloud architecture, technical governance, and foundational security requirements before production onboarding.
+- Delivered a secure Google Cloud and GKE container-platform capability, establishing Macquarie’s second hyperscale cloud platform and enabling modern engineering practices.
+
+### Commonwealth Bank of Australia — Program Manager & Strategic Adviser, Cloud, Resilience & Infrastructure
+2011 - 2018
+
+- Trusted adviser to the Executive General Manager on IT delivery, cloud, resilience, and infrastructure strategy in a large, highly regulated banking environment.
+- Secured funding exceeding $100M for major cloud, resilience, application-modernisation, and data-centre transformation programs.
+- Led the automation workstream for the $55M OneCloud hybrid-cloud program, integrating AWS, Azure, and on-premises platforms with CI/CD and DevOps practices.
+- Managed a portfolio of 40 projects and project managers delivering infrastructure modernisation, resilience uplift, and risk-aligned operational outcomes.
+- Authored strategic papers on cloud deployment, application modernisation, data-centre strategy, and risk/compliance transformation, supporting executive decision-making and funding approvals.
+
 
 ### Earlier Career — Aviation, Defence & Technology Leadership
 
-- Royal Australian Air Force and Boeing Wedgetail AEWC program: engineering and program management in safety-critical, multidisciplinary delivery environments.
-- Technology strategy, cloud and infrastructure leadership roles across enterprise and regulated environments.
+- **SMS Management & Technology** — Consultant Project Manager
+- **BAE Systems Australia** — Senior Program Manager, RAAF Wedgetail Program
+- **Extensil, Silicon Valley start-up** — Design Engineer
+- **Royal Australian Air Force** — Engineer
 
 ## Skills
 
