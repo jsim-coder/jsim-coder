@@ -23,7 +23,7 @@ A "T-shaped" executive combining deep hands-on expertise in cloud and AI securit
 
 ## Experience
 
-### Professional Development - Career Break
+### Professional Development - Independent Research and Development
 **Technology R&D** | Jan 2026 – Present
 
 - Agentic AI and AWS Serverless Development
